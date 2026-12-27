@@ -1,0 +1,12 @@
+@layer theme, base, mui, components, utilities;
+@import "tailwindcss";
+@theme inline {
+  --color-brand: var(--mui-palette-secondary-main);
+  --color-action: var(--mui-palette-primary-main);
+  --color-ink: var(--mui-palette-text-primary);
+  --color-muted: var(--mui-palette-text-secondary);
+  --color-line: var(--mui-palette-divider);
+  --color-canvas: var(--mui-palette-background-default);
+  --color-orange: var(--mui-palette-warning-main);
+  --font-sans: "Inter Variable", sans-serif;
+}
